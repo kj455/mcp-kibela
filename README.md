@@ -1,5 +1,6 @@
 # mcp-kibela 🗒️
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/kj455/mcp-kibela)](https://archestra.ai/mcp-catalog/kj455__mcp-kibela)
 [![smithery badge](https://smithery.ai/badge/@kj455/mcp-kibela)](https://smithery.ai/server/@kj455/mcp-kibela)
 [![npm version](https://badge.fury.io/js/@kj455%2Fmcp-kibela.svg)](https://www.npmjs.com/package/@kj455/mcp-kibela)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
