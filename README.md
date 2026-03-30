@@ -19,6 +19,10 @@ The mcp-kibela server provides the following features:
 
 ---
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kj455-mcp-kibela).
+
 ## Prerequisites 📋
 
 Before you begin, ensure you have:
